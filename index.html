@@ -1,6 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google Analytics (GA4, G-1HV2L0ZRY0). Loads only on the live domain, so staging and previews are not counted. -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+if(/(^|\.)jflaskerudinc\.com$/.test(location.hostname)){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-1HV2L0ZRY0';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-1HV2L0ZRY0')}
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>J Flaskerud Inc | Operations Focused Salesforce Consulting</title>
@@ -960,6 +965,14 @@ document.querySelectorAll('canvas.leafshadow').forEach(function(c){
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&hdr.classList.contains('menu-open')){set(false);btn.focus()}});
   document.addEventListener('click',function(e){if(!hdr.contains(e.target))set(false)});
   matchMedia('(min-width:1000px)').addEventListener('change',function(m){if(m.matches)set(false)});
+})();
+/* 10. Analytics events (GA4): which button opened the contact form, and each form that was sent */
+(function(){
+  document.addEventListener('click',function(e){var a=e.target.closest('[data-open-message]');if(!a)return;
+    gtag('event','open_contact_form',{button_label:a.textContent.trim().slice(0,60),form_mode:a.dataset.openMessage==='buy'?'buy':'message'})});
+  document.addEventListener('submit',function(e){if(e.defaultPrevented||!e.target.closest('.mform'))return;
+    var buy=!!e.target.querySelector('[name=Campaign_ID]')&&!e.target.querySelector('[name=Campaign_ID]').disabled;
+    gtag('event','generate_lead',{form_mode:buy?'buy':'message'})});
 })();
 </script>
 </body>
