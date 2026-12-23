@@ -9,13 +9,13 @@ if(/(^|\.)jflaskerudinc\.com$/.test(location.hostname)){var s=document.createEle
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>J Flaskerud Inc | Operations Focused Salesforce Consulting</title>
-<meta name="description" content="J Flaskerud Inc does operations focused Salesforce consulting: Sales Cloud, Flow, integrations, Claude connected to Salesforce through MCP, and fractional COO work for small Salesforce consulting firms.">
+<meta name="description" content="Operations focused Salesforce consulting for companies across the US: audits, implementations, CRM migrations, automation, integrations, dashboards and admin services.">
 <link rel="canonical" href="https://jflaskerudinc.com/">
 <meta property="og:title" content="J Flaskerud Inc | Operations Focused Salesforce Consulting">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="J Flaskerud Inc">
 <meta property="og:url" content="https://jflaskerudinc.com/">
-<meta property="og:description" content="Operations focused Salesforce consulting: Sales Cloud, Flow and integrations, Claude connected to Salesforce through MCP, and fractional COO work for Salesforce consulting firms.">
+<meta property="og:description" content="Operations focused Salesforce consulting for companies across the US: audits, implementations, CRM migrations, automation, integrations, dashboards and admin services.">
 <meta property="og:image" content="https://jflaskerudinc.com/assets/og-image.jpg?v=6">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
@@ -33,7 +33,7 @@ if(/(^|\.)jflaskerudinc\.com$/.test(location.hostname)){var s=document.createEle
    "url": "https://jflaskerudinc.com/",
    "logo": "https://jflaskerudinc.com/assets/favicon-192.png",
    "image": "https://jflaskerudinc.com/assets/og-image.jpg",
-   "description": "Operations focused Salesforce consulting: Sales Cloud, Flow and integrations, Claude connected to Salesforce through MCP, and fractional COO work for Salesforce consulting firms.",
+   "description": "Operations focused Salesforce consulting for companies across the US: audits, implementations, CRM migrations, automation, integrations, dashboards and admin services.",
    "address": {
     "@type": "PostalAddress",
     "addressLocality": "Greenville",
@@ -98,7 +98,8 @@ if(/(^|\.)jflaskerudinc\.com$/.test(location.hostname)){var s=document.createEle
    "audience": {
     "@type": "BusinessAudience",
     "name": "Companies on Salesforce"
-   }
+   },
+   "url": "https://jflaskerudinc.com/"
   },
   {
    "@type": "Service",
@@ -115,7 +116,8 @@ if(/(^|\.)jflaskerudinc\.com$/.test(location.hostname)){var s=document.createEle
    "audience": {
     "@type": "BusinessAudience",
     "name": "Salesforce consulting firms"
-   }
+   },
+   "url": "https://jflaskerudinc.com/fractional-coo/"
   },
   {
    "@type": "Service",
@@ -131,14 +133,15 @@ if(/(^|\.)jflaskerudinc\.com$/.test(location.hostname)){var s=document.createEle
    },
    "offers": {
     "@type": "Offer",
-    "url": "https://jflaskerudinc.com/#featured",
+    "url": "https://jflaskerudinc.com/connect-ai-to-salesforce/",
     "priceCurrency": "USD",
     "priceSpecification": {
      "@type": "PriceSpecification",
      "minPrice": 1200,
      "priceCurrency": "USD"
     }
-   }
+   },
+   "url": "https://jflaskerudinc.com/connect-ai-to-salesforce/"
   }
  ]
 }
@@ -318,6 +321,9 @@ header.menu-open .menu-btn .i-x{display:block}
 #featured .fb-t{position:relative;padding-bottom:6px;background:var(--grad-brass-text);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
 #featured .fb-t::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:linear-gradient(90deg,var(--brass-light),var(--brass-deep));transform:scaleX(.32);transform-origin:left;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
 #featured .fbtn:hover .fb-t::after,#featured .fbtn:focus-visible .fb-t::after{transform:scaleX(1)}
+
+#featured .fmore{display:block;width:fit-content;margin-top:14px;font-size:15px;color:var(--gold-soft);text-underline-offset:4px;text-decoration-thickness:1px}
+#featured .fmore:hover{color:#ffe9bd}
 
 /* chat window (Claude's own colors, on purpose) */
 #featured .fchat{display:flex;flex-direction:column;overflow:hidden;min-height:360px;font-size:14.5px;line-height:1.5;background:#1F1E1D;border-radius:var(--r-window);box-shadow:0 18px 40px rgba(0,0,0,.5)}
@@ -705,7 +711,7 @@ html:has(.modal[open]){overflow:hidden}
         </div></div>
         <div class="fmain"><h2>Put your AI to work</h2>
         <p class="lead">Connect Claude or your preferred AI assistant to your Salesforce org through MCP. Ask about pipeline, update Accounts, and have AI work for you across Salesforce, Fin.ai, HubSpot, Google Drive, and more.</p>
-        <div class="fbuy"><div class="fprice"><i>Starting at</i><b><sup>$</sup>1,200</b><span>One-time charge.<br>Includes basic configuration of Salesforce MCP server.</span></div><a class="fbtn" href="mailto:jentzen@jflaskerudinc.com?subject=Buy%3A%20Claude%20%2B%20Salesforce%20MCP%20setup" data-open-message="buy"><span class="fb-t">Buy</span></a></div></div>
+        <div class="fbuy"><div class="fprice"><i>Starting at</i><b><sup>$</sup>1,200</b><span>One-time charge.<br>Includes basic configuration of Salesforce MCP server.<a class="fmore" href="connect-ai-to-salesforce/">See how it works</a></span></div><a class="fbtn" href="mailto:jentzen@jflaskerudinc.com?subject=Buy%3A%20Claude%20%2B%20Salesforce%20MCP%20setup" data-open-message="buy"><span class="fb-t">Buy</span></a></div></div>
       </div>
       <div class="fchat sq" aria-label="Sample conversation between a sales leader and Claude connected to Salesforce">
         <div class="fbar"><i></i><i></i><i></i><span>Claude</span></div>
@@ -731,7 +737,6 @@ html:has(.modal[open]){overflow:hidden}
       <button role="tab" id="s3" aria-controls="sp3" aria-selected="false" tabindex="-1">For Customer Support</button>
       <button role="tab" id="s4" aria-controls="sp4" aria-selected="false" tabindex="-1">For Finance</button>
       <button role="tab" id="s5" aria-controls="sp5" aria-selected="false" tabindex="-1">For Leadership</button>
-      <button role="tab" id="s6" aria-controls="sp6" aria-selected="false" tabindex="-1">For Consulting Firms</button>
     </div>
     <div class="panels amb-light rv"><canvas class="leafshadow" width="430" height="265" aria-hidden="true"></canvas><div class="winlight" aria-hidden="true"></div>
       <div class="panel" role="tabpanel" id="sp1" aria-labelledby="s1">
@@ -779,10 +784,6 @@ html:has(.modal[open]){overflow:hidden}
         <div><h3><mark class="mk">Answers</mark> without waiting</h3><p>Keep up to date with dashboards and forecasts to make sure your team is trending in the right direction. Get notified on important events and churn indicators. Then analyze your data on a deeper level to find bottlenecks, gaps, and leaking revenue.</p></div>
         <div class="shot shot-leadership" role="img" aria-label="Q4 revenue forecast with churn risk and forecast gap callouts"></div>
       </div>
-      <div class="panel" role="tabpanel" id="sp6" aria-labelledby="s6" hidden>
-        <div><h3>A <mark class="mk">Fractional COO</mark> for your Salesforce consulting firm</h3><p>Running a consulting firm can be tricky with so many moving projects. Find the bottlenecks, then fix them with a plan backed by data.</p><p>Decrease context switching and time to deliver with a clean delivery pipeline.<br>Reduce rework and mistakes with change management and documentation.<br>Enable your team with Agile training and habit building.</p></div>
-        <div class="cfl"><ul><li><b>Operations audit</b><span>Map how work moves from signed deal to delivered project, find where it stalls, and get a plan to fix it.</span></li><li><b>Delivery pipeline</b><span>See priorities, estimates, workload and bottlenecks in one place.</span></li><li><b>Change management</b><span>A release process and documentation that cut rework and mistakes.</span></li><li><b>Team habits</b><span>Agile training and routines that cut context switching.</span></li></ul></div>
-      </div>
     </div>
     </div>
   </div>
@@ -809,8 +810,8 @@ html:has(.modal[open]){overflow:hidden}
           <div class="winlight" aria-hidden="true"></div><span class="tag">For Salesforce consulting firms</span>
           <h3>Business Consulting</h3>
           <p>Deliver projects faster, cut rework, and grow recurring revenue without burning out your team.</p><span class="more" aria-hidden="true"><b>+</b>What&#39;s included</span>
-          <ul class="checks"><li>Business audit</li><li>Delivery pipeline design</li><li>Project management</li><li>Change management</li><li>Knowledge base &amp; data dictionaries</li><li>Contracts &amp; billing models</li><li>Leadership reporting &amp; KPIs</li><li>Team training &amp; habit building</li><li>Fractional COO</li></ul>
-          <a class="btn btn-gold" href="mailto:jentzen@jflaskerudinc.com?subject=Fractional%20COO" data-open-message>Talk about operations</a>
+          <ul class="checks"><li>Business audit</li><li>Delivery pipeline design</li><li>Change management</li><li>Fractional COO</li></ul>
+          <a class="btn btn-gold" href="fractional-coo/">See business consulting</a>
         </div>
       </article>
     </div>
