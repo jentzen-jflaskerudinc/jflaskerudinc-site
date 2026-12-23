@@ -516,6 +516,9 @@ header.menu-open .menu-btn .i-x{display:block}
 .card .checks li{position:relative;padding-left:24px;font-size:15px;color:var(--cream-text)}
 .card .checks li::before{content:"";position:absolute;left:8px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--gold-soft)}
 .card .btn{align-self:flex-start;margin-top:auto}
+.card .cact{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:auto}
+.card .lmore{padding:8px 0;font-size:15px;color:var(--gold-soft);text-underline-offset:4px;text-decoration-thickness:1px}
+.card .lmore:hover{color:#ffe9bd}
 /* light effects: leaf shadow on the Salesforce card, window light on the Business card */
 .card .leafshadow{z-index:-1;width:100%;right:-12%;top:-10%;opacity:.4;filter:blur(10px);-webkit-mask-image:linear-gradient(140deg,transparent 20%,#000 68%);mask-image:linear-gradient(140deg,transparent 20%,#000 68%)}
 .card .winlight{z-index:-1;inset:-12%;background:linear-gradient(208deg,transparent 0 55%,#ffbd653d 56% 68%,#1d0b0680 69% 72%,#ffbd6545 73% 85%,transparent 86%),linear-gradient(252deg,transparent 0 74%,#200b04b0 75% 78%,transparent 79%);opacity:.92;filter:blur(9px);-webkit-mask-image:radial-gradient(ellipse 54% 57% at 14% 83%,black 15%,transparent 95%);mask-image:radial-gradient(ellipse 54% 57% at 14% 83%,black 15%,transparent 95%)}
@@ -535,12 +538,12 @@ header.menu-open .menu-btn .i-x{display:block}
   @starting-style{.card .more{opacity:0}}
   .card .more b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--gold-button);font-size:18px;line-height:1;font-weight:500;color:var(--gold-soft)}
   .card:hover .more,.card:focus-within .more{display:none}
-  .card .checks,.card .btn{opacity:0;visibility:hidden;transform:translateY(10px)}
+  .card :is(.checks,.btn,.lmore){opacity:0;visibility:hidden;transform:translateY(10px)}
   .card .checks{max-height:0;margin:0;overflow:hidden;transition:max-height .45s var(--ease-io),margin .45s var(--ease-io),opacity .3s,visibility 0s .3s}
-  .card .btn{transition:opacity .3s,transform .3s,visibility 0s .3s,background .2s}
+  .card :is(.btn,.lmore){transition:opacity .3s,transform .3s,visibility 0s .3s,background .2s}
   .card:hover .checks,.card:focus-within .checks{max-height:420px;margin:18px 0 28px;grid-template-columns:1fr 1fr;column-gap:28px;transition:max-height .45s var(--ease-io),margin .45s var(--ease-io),opacity .3s .2s ease,transform .3s .2s ease,visibility 0s}
-  .card:hover :is(.checks,.btn),.card:focus-within :is(.checks,.btn){opacity:1;visibility:visible;transform:none}
-  .card:hover .btn,.card:focus-within .btn{transition:opacity .3s .2s ease,transform .3s .2s ease,visibility 0s,background .2s}
+  .card:hover :is(.checks,.btn,.lmore),.card:focus-within :is(.checks,.btn,.lmore){opacity:1;visibility:visible;transform:none}
+  .card:hover :is(.btn,.lmore),.card:focus-within :is(.btn,.lmore){transition:opacity .3s .2s ease,transform .3s .2s ease,visibility 0s,background .2s}
 }
 @media (max-width:800px){.svc-grid{grid-template-columns:minmax(0,1fr)}}
 
@@ -935,7 +938,7 @@ document.querySelectorAll('canvas.leafshadow').forEach(function(c){
   var auto=0;
   dlg.addEventListener('close',function(){clearInterval(timer);timer=0;clearTimeout(auto)});
   dlg.addEventListener('click',function(e){if(e.target===dlg||e.target.closest('[data-close]'))close()});
-  document.querySelectorAll('[data-open-message]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();setMode(a.dataset.openMessage);tag=a.dataset.openMessage==='buy'?BUY_TAG:'[Clicked: '+a.textContent.trim()+']';open(false)})});
+  document.querySelectorAll('[data-open-message]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();setMode(a.dataset.openMessage);tag=a.dataset.openMessage==='buy'?BUY_TAG:'[Clicked: '+a.textContent.trim()+(a.dataset.from?' ('+a.dataset.from+')':'')+']';open(false)})});
   // send the visitor back to this same page after Salesforce saves the Lead
   if(/^https?:$/.test(location.protocol)&&!/claude|localhost|127\./.test(location.hostname))ret.value=location.origin+location.pathname.replace(/[^/]*$/,'')+'../sent.html';
   form.addEventListener('submit',function(e){
