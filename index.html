@@ -607,6 +607,18 @@ header.menu-open .menu-btn .i-x{display:block}
 @media (max-width:1000px){.posts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.posts{grid-template-columns:minmax(0,1fr)}.post .cover{aspect-ratio:auto;min-height:250px}}
 
+/* Free tools: a small list near the end of the page. One <li> per tool; add new tools at the end. */
+.tools{list-style:none;padding:0;overflow:hidden;border:1px solid rgba(15,39,29,.10);border-radius:var(--r-box);corner-shape:squircle;background:var(--card)}
+.tools li + li{border-top:1px solid var(--line)}
+.tools a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) 20px;align-items:center;gap:8px 32px;padding:24px clamp(24px,3.5vw,40px);text-decoration:none;color:var(--green);transition:background .2s}
+.tools a:hover{background:rgba(var(--brass-rgb),.1)}
+.tools a:focus-visible{outline:3px solid var(--forest);outline-offset:-6px;border-radius:var(--r-box)}
+.tools b{font-size:20px;font-weight:600;line-height:1.25}
+.tools span{font-size:16px;line-height:1.5;color:var(--muted)}
+.tools svg{width:20px;height:20px;color:var(--brass-deep);transition:transform .2s}
+.tools a:hover svg{transform:translateX(4px)}
+@media (max-width:640px){.tools a{grid-template-columns:minmax(0,1fr) 20px;padding:20px 24px}.tools span{grid-row:2}.tools svg{grid-row:1/3;grid-column:2}}
+
 /* ---------- 11. Contact, footer, floating CTA ---------- */
 .contact{position:relative;overflow:hidden;margin:var(--secgap) clamp(12px,2vw,24px) clamp(12px,2vw,24px);padding:clamp(64px,9vw,110px) 0;border-radius:var(--r-box);corner-shape:squircle;color:var(--bone);background:linear-gradient(90deg,#0F271D 0%,#0F271D 40%,rgba(15,39,29,.55) 75%,rgba(15,39,29,.35) 100%),url("assets/poster.jpg") right center/cover no-repeat,var(--forest)}
 .contact .eye{margin:0 0 10px;color:rgba(238,232,218,.7)}
@@ -859,6 +871,16 @@ html:has(.modal[open]){overflow:hidden}
         <div class="pbody"><p>Created an AI agent that reads support tickets, identifies issues, recommends a solution, then builds the solution in a sandbox if a human approves. This resulted in <strong class="hl">decreased resolution times and increased project throughput.</strong></p></div>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- Free tools -->
+<section class="sec" id="tools">
+  <div class="wrap">
+    <p class="eye rv">Free tools</p>
+    <ul class="tools rv">
+      <li><a href="salesforce-login-check/"><b>Login deadline checker</b><span>See which Salesforce integrations stop logging in on February 20, 2027.</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+    </ul>
   </div>
 </section>
 
