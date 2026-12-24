@@ -681,7 +681,11 @@ nav a[aria-current]{opacity:1;color:var(--gold-soft)}
 /* ---------- 14. Login deadline checker ---------- */
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap} /* the approved live styles have no .vh yet */
 .lede{margin:22px 0 0!important}
-.lc{position:relative;left:50%;transform:translateX(-50%);width:min(860px,calc(100vw - 2*var(--gutter)));margin:34px 0 0;padding:clamp(20px,3.4vw,38px);border:1px solid var(--line);border-radius:var(--r-box);corner-shape:squircle;background:var(--card);font-size:17px;line-height:1.55}
+/* title, intro, checker and article share one left edge; the checker is wider so its table fits */
+.art{max-width:calc(860px + 2*var(--gutter))}
+.art > :not(h1,.lc){max-width:700px}
+.art h1{max-width:none}
+.lc{position:relative;margin:34px 0 0;padding:clamp(20px,3.4vw,38px);border:1px solid var(--line);border-radius:var(--r-box);corner-shape:squircle;background:var(--card);font-size:17px;line-height:1.55}
 .art .lc h2{margin:0 0 12px}
 .lc ol{margin:0 0 20px;padding-left:22px}
 .lc li{margin:.3em 0}
